@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Immersive Designs Inc.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        body {
+            overscroll-behavior-y: none;
+        }
+    </style>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#007AFF", // Electric Blue
+              "background-light": "#FAFAFA",
+              "background-dark": "#1a1a1a",
+              "text-light": "#1a1a1a",
+              "text-dark": "#FAFAFA",
+              "subtext-light": "#666666",
+              "subtext-dark": "#999999",
+              "card-light": "#FFFFFF",
+              "card-dark": "#2c2c2e",
+              "border-light": "#EAEAEA",
+              "border-dark": "#3a3a3c",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4 justify-between max-w-6xl mx-auto">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1">Immersive Inc.</h2>
+<nav class="hidden sm:flex items-center gap-6 text-sm font-semibold text-subtext-light dark:text-subtext-dark">
+<a class="hover:text-primary transition-colors" href="#services">Services</a>
+<a class="hover:text-primary transition-colors" href="#portfolio">Portfolio</a>
+<a class="hover:text-primary transition-colors" href="#contact">Contact</a>
+</nav>
+<div class="flex sm:hidden w-12 shrink-0 items-center justify-end" data-icon="List" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined text-text-light dark:text-text-dark">menu</span>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative">
+<div class="@container">
+<div class="p-4">
+<div class="flex min-h-[60vh] sm:min-h-[70vh] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 rounded-lg items-center justify-center p-4 text-center" data-alt="Abstract blue and purple energy flowing in digital space" style='background-image: linear-gradient(rgba(26, 26, 26, 0.4) 0%, rgba(26, 26, 26, 0.8) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSpd0IyOPLLKORh0KM6su2HHVbZhW4BDaaYC6EhnnvxcOKmZ11ojYjpOfcL3QacJX0PFpHa86bDFYeuJNff_4oNgcgbYA0dI1hZZAF4i4nrEcQL46yUZO60wk7BHaOCbo2GkNKhiYRDBEIMqzev3g_Xik5fxOW9sUJ4j_JeuSmGnxCwr2rthkrYzGztJ4W4CQYFGmQo63xJnnlbNwSbS8agw9vLPcZxNDkfqErvULR0IvadRI7yH1NfwTY5I53Axbh_Zu5sDYHFBQ");'>
+<div class="flex flex-col gap-2 max-w-3xl">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] sm:text-6xl">현실과 가상의 경계를 허무는 기술</h1>
+<p class="text-white/80 text-sm font-normal leading-normal @[480px]:text-base">우리는 경험을 디자인하여 물리적 세계와 디지털 세계를 매끄럽게 연결합니다.</p>
+</div>
+<a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 @[480px]:h-12 @[480px]:px-8 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base hover:opacity-90 transition-opacity" href="#contact">
+<span class="truncate">프로젝트 문의하기</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-12 sm:py-20 px-4 max-w-6xl mx-auto" id="services">
+<h2 class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] mb-8 text-center sm:text-left">Our Services</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="flex flex-col gap-4 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6">
+<div class="text-primary" data-icon="VirtualReality" data-size="32px" data-weight="regular">
+<span class="material-symbols-outlined !text-4xl">view_in_ar</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">VR/AR 콘텐츠 제작</h3>
+<p class="text-subtext-light dark:text-subtext-dark text-sm font-normal leading-normal">사용자를 완전히 몰입시키는 가상 및 증강 현실 경험을 만듭니다.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6">
+<div class="text-primary" data-icon="PaintBrush" data-size="32px" data-weight="regular">
+<span class="material-symbols-outlined !text-4xl">palette</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">인터랙티브 미디어 아트</h3>
+<p class="text-subtext-light dark:text-subtext-dark text-sm font-normal leading-normal">최첨단 미디어 설치물을 통해 관객의 참여를 유도합니다.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6">
+<div class="text-primary" data-icon="Eye" data-size="32px" data-weight="regular">
+<span class="material-symbols-outlined !text-4xl">space_dashboard</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">공간 디자인</h3>
+<p class="text-subtext-light dark:text-subtext-dark text-sm font-normal leading-normal">몰입형 기술로 물리적 공간을 혁신적으로 변화시킵니다.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Section -->
+<section class="py-12 sm:py-20 px-4 bg-card-light dark:bg-card-dark" id="portfolio">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] mb-8 text-center">Featured Projects</h2>
+<div class="relative">
+<div class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth pb-6 gap-6" style="scrollbar-width: none; -ms-overflow-style: none;">
+<div class="flex-shrink-0 w-4/5 sm:w-1/3 snap-center">
+<div class="relative overflow-hidden rounded-lg aspect-square group">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A person wearing a VR headset in a colorful room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr4VdqOoYMdizI7KXZYop3qIdkGCzg2bRpCZW2rGlXEmYstknU4S9MQOtafsEzJ7FHNbbxScAVHMSW1xO1c_6nA_BS126Np64n9WWR_Rz8jvo4mEFm0yeO07V50osdPhWaw_DZ1LGrGXuYWTjL-fhledZjNy0nBPfeHdHfKVLEYiteF-qV5EPB7-uT_NX8xWt3ai3Ie51anYa3rtJGpUs6cXS8Xkse_wNMm_ct7CRArt1S923xr6fkIizyHW6ZN_BZ3A9rxUcm21A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-white text-xl font-bold">A사 브랜드 익스피리언스</h3>
+<p class="text-white/80 text-sm">VR 전시</p>
+</div>
+</div>
+</div>
+<div class="flex-shrink-0 w-4/5 sm:w-1/3 snap-center">
+<div class="relative overflow-hidden rounded-lg aspect-square group">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Interior of a modern museum with interactive light installations" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPcpLWRP2T9zOsdKqlnLPkYv1D_bFCUtMIcwxkFuW0oxUodO_tvIxZ7leqCyGMdFTFjdeFpxFGyHpn1zA1mw4amD3XTy5FcXWQEz0lRhU0Buj1pKaJ5wECxOw-So4idjQ7J3HAzREB1WIiqryoZGiyvE-PFLCWWiAuNv6usc0-K8NC4XjjWlgVNn42O_SRoooNt1NZyTcp4S4WvlEjusTh-1Qqum9kKKHCh4Rp2_uYVfXGXg4uSXc_pFOvatOByPLE5RXLN3W-Wpk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-white text-xl font-bold">B 뮤지엄 VR 투어</h3>
+<p class="text-white/80 text-sm">인터랙티브 아트</p>
+</div>
+</div>
+</div>
+<div class="flex-shrink-0 w-4/5 sm:w-1/3 snap-center">
+<div class="relative overflow-hidden rounded-lg aspect-square group">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A futuristic product showcase with holographic displays" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuMVjxNoKzPMaQNj4MZJa6RcszOmAmFUBltcGTlZ9CYqUeWDq2qTqKEidofkwRgOcGQQco_fkEW5NNvVwZbpI_z0-xBfpgno5aXEMhxOXTP1nD1h5X8SBeWWIx_7sgl3cReUbHluvK1psCUHX_vUk1zb6m9jvds2h1vl17awHOqO19V8UlwDgRRJvlS9ZrA74LGfCbeRW4x81h4zaos-po5o_DwdAlJ5PCD0rIsYwV4Kdg8zroiUoErZ5c-FMAQGjRVQ1hmamMY68"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-white text-xl font-bold">C사 플래그십 스토어</h3>
+<p class="text-white/80 text-sm">공간 디자인</p>
+</div>
+</div>
+</div>
+<div class="flex-shrink-0 w-4/5 sm:w-1/3 snap-center">
+<div class="relative overflow-hidden rounded-lg aspect-square group">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="People interacting with a large touch screen display at an event" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq-KEntHPnazUohWM_0RCuMrKy8_JaOwklqe8pdr-IoeXYxN3P2DjW2Ncw2gh-brU9GV-80uRcrxJ7QlgwAvOJqaVuQ-k9_uk43dl1yaGpwwe_CmYpGWGY1ojwkeDyw9CkLKEqnVYP1GjFp0cRzh6LpbjAGnj5VbYqqY6T6kxML8QlaS2uk7ehbLvUxcZlievnNw7fGuGc_JkG-tFSTrXNiZhHULSpu2CvO83m3jaxOcwgvp_E2qdKZb3HCEz1jYUs7ZTt7GdAfHQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-white text-xl font-bold">D 페스티벌 미디어 월</h3>
+<p class="text-white/80 text-sm">인터랙티브 미디어</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-12 sm:py-20 px-4 max-w-6xl mx-auto" id="contact">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+<div class="flex flex-col gap-4">
+<h2 class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em]">Let's Create Together</h2>
+<p class="text-subtext-light dark:text-subtext-dark text-base font-normal leading-normal">프로젝트에 대해 궁금한 점이 있으신가요? 저희에게 연락주시면, 여러분의 아이디어를 현실로 만들어 드리겠습니다.</p>
+<div class="flex flex-col gap-3 mt-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">mail</span>
+<a class="text-text-light dark:text-text-dark hover:text-primary transition-colors" href="mailto:hello@immersive.inc">hello@immersive.inc</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">call</span>
+<a class="text-text-light dark:text-text-dark hover:text-primary transition-colors" href="tel:+82212345678">+82 2 1234 5678</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<span class="text-text-light dark:text-text-dark">서울특별시, 대한민국</span>
+</div>
+</div>
+</div>
+<div class="rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 sm:p-8">
+<form action="#" class="flex flex-col gap-6" method="POST">
+<div>
+<label class="block text-sm font-medium text-subtext-light dark:text-subtext-dark mb-2" for="name">Name</label>
+<input class="block w-full rounded border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark focus:ring-primary focus:border-primary" id="name" name="name" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-subtext-light dark:text-subtext-dark mb-2" for="email">Email</label>
+<input class="block w-full rounded border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark focus:ring-primary focus:border-primary" id="email" name="email" type="email"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-subtext-light dark:text-subtext-dark mb-2" for="message">Message</label>
+<textarea class="block w-full rounded border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark focus:ring-primary focus:border-primary" id="message" name="message" rows="4"></textarea>
+</div>
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-full shadow-sm text-sm font-bold text-white bg-primary hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-opacity" type="submit">
+                            Send Message
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-card-light dark:bg-card-dark">
+<div class="max-w-6xl mx-auto py-8 px-4 flex flex-col sm:flex-row justify-between items-center text-center sm:text-left gap-4">
+<p class="text-sm text-subtext-light dark:text-subtext-dark">© 2024 Immersive Inc. All rights reserved.</p>
+<div class="flex gap-4">
+<a class="text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors" href="#">Twitter</a>
+<a class="text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors" href="#">LinkedIn</a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

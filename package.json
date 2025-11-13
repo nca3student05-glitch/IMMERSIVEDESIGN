@@ -1,0 +1,25 @@
+{
+  "name": "immersive-designs-inc",
+  "version": "1.0.0",
+  "description": "Immersive Designs Inc. - VR/AR 콘텐츠 제작 및 인터랙티브 미디어 아트 포트폴리오 웹사이트",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "immersive",
+    "vr",
+    "ar",
+    "portfolio",
+    "web"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
